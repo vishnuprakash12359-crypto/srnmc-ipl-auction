@@ -25,10 +25,10 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 24,Anmolpreet Singh,India,BAT,0.5,73
 25,Manish Pandey,India,BAT,0.5,72
 26,Karun Nair,India,BAT,0.5,71
-27,Sai Sudharsan,India,BAT,0.5,70
+27,Sai Sudharsan,India,BAT,0.5,89
 28,Ajinkya Rahane,India,BAT,0.5,69
-29,Cheteshwar Pujara,India,BAT,0.5,68
-30,Abhishek Porel,India,BAT,0.5,67
+29,Vaibhav Suryavanshi,India,BAT,0.5,82
+30,Abhishek Porel,India,WK,0.5,67
 31,MS Dhoni,India,WK,2,96
 32,Rishabh Pant,India,WK,2,95
 33,Sanju Samson,India,WK,2,94
@@ -37,7 +37,7 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 36,Jitesh Sharma,India,WK,1,91
 37,Dhruv Jurel,India,WK,1,90
 38,Prabhsimran Singh,India,WK,1,89
-39,Wriddhiman Saha,India,WK,1,88
+39,Urvil Patel,India,WK,1,88
 40,KS Bharat,India,WK,1,87
 41,Anuj Rawat,India,WK,0.5,86
 42,Kumar Kushagra,India,WK,0.5,85
@@ -81,9 +81,9 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 80,T Natarajan,India,BOWL,0.5,82
 81,Deepak Chahar,India,BOWL,0.5,81
 82,Sandeep Sharma,India,BOWL,0.5,80
-83,Umesh Yadav,India,BOWL,0.5,79
+83,Digvesh Rathi,India,BOWL,0.5,79
 84,Ishant Sharma,India,BOWL,0.5,78
-85,Navdeep Saini,India,BOWL,0.5,77
+85,Prince Yadav,India,BOWL,0.5,77
 86,Umran Malik,India,BOWL,0.5,76
 87,Mayank Yadav,India,BOWL,0.5,75
 88,Mohsin Khan,India,BOWL,0.5,74
@@ -93,19 +93,19 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 92,Vaibhav Arora,India,BOWL,0.5,70
 93,Harshit Rana,India,BOWL,0.5,69
 94,Suyash Sharma,India,BOWL,0.5,68
-95,David Warner,Overseas,BAT,2,96
+95,Jake Fraser-McGurk,Overseas,BAT,2,96
 96,Travis Head,Overseas,BAT,2,95
-97,Steve Smith,Overseas,BAT,2,94
+97,Jacob Bethell,Overseas,AR,2,94
 98,David Miller,Overseas,BAT,2,93
 99,Shimron Hetmyer,Overseas,BAT,1,92
 100,Tim David,Overseas,BAT,1,91
-101,Harry Brook,Overseas,BAT,1,90
+101,Sherfane Rutherford,Overseas,BAT,1,90
 102,Faf du Plessis,Overseas,BAT,1,89
-103,Kane Williamson,Overseas,BAT,1,88
+103,Rachin Ravindra,Overseas,AR,1,88
 104,Will Jacks,Overseas,BAT,1,87
-105,Reeza Hendricks,Overseas,BAT,0.5,86
+105,Matthew Short,Overseas,AR,0.5,86
 106,Dewald Brevis,Overseas,BAT,0.5,85
-107,Ashton Turner,Overseas,BAT,0.5,84
+107,Bevon Jacobs,Overseas,BAT,0.5,84
 108,Jos Buttler,Overseas,WK,2,96
 109,Phil Salt,Overseas,WK,2,95
 110,Heinrich Klaasen,Overseas,WK,2,94
@@ -116,7 +116,7 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 115,Devon Conway,Overseas,WK,1,89
 116,Ryan Rickelton,Overseas,WK,1,88
 117,Josh Inglis,Overseas,WK,1,87
-118,Andre Russell,Overseas,AR,2,96
+118,Aaron Hardie,Overseas,AR,2,80
 119,Sunil Narine,Overseas,AR,2,95
 120,Glenn Maxwell,Overseas,AR,2,94
 121,Marcus Stoinis,Overseas,AR,2,93
@@ -124,13 +124,13 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 123,Liam Livingstone,Overseas,AR,1,91
 124,Sam Curran,Overseas,AR,1,90
 125,Cameron Green,Overseas,AR,1,89
-126,Moeen Ali,Overseas,AR,1,88
+126,Glenn Phillips,Overseas,AR,1,88
 127,Marco Jansen,Overseas,AR,1,87
 128,Azmatullah Omarzai,Overseas,AR,0.5,86
 129,Romario Shepherd,Overseas,AR,0.5,85
 130,Mitchell Santner,Overseas,AR,0.5,84
-131,David Willey,Overseas,AR,0.5,83
-132,Chris Woakes,Overseas,AR,0.5,82
+131,Corbin Bosch,Overseas,AR,0.5,83
+132,Jamie Overton,Overseas,AR,0.5,82
 133,Rashid Khan,Overseas,BOWL,2,96
 134,Mitchell Starc,Overseas,BOWL,2,95
 135,Pat Cummins,Overseas,BOWL,2,94
@@ -147,5 +147,5 @@ ID,Player,Eligibility,Role,Mock base price (Cr),Illustrative rating
 146,Adam Zampa,Overseas,BOWL,0.5,83
 147,Naveen-ul-Haq,Overseas,BOWL,0.5,82
 148,Jofra Archer,Overseas,BOWL,0.5,81
-149,Reece Topley,Overseas,BOWL,0.5,80
+149,Spencer Johnson,Overseas,BOWL,0.5,80
 150,Nathan Ellis,Overseas,BOWL,0.5,79

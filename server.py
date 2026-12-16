@@ -77,6 +77,15 @@ def action():
       c.execute('DELETE FROM teams')
       c.execute('UPDATE settings SET registration_open=1')
      else: c.execute('UPDATE teams SET budget=10000,points=0')
+   elif a=='reload_roster':
+    if d.get('confirm')!='reload_roster': raise ValueError('Confirmation required')
+    if l['player'] is not None or c.execute("SELECT 1 FROM players WHERE owner IS NOT NULL OR status='sold'").fetchone(): raise ValueError('Export results and reset auction before replacing player list')
+    from pathlib import Path
+    with open(Path(__file__).with_name('players.csv'),encoding='utf-8-sig') as f:
+     roster=list(csv.DictReader(f))
+    c.execute('DELETE FROM players')
+    for r in roster:
+     c.execute('INSERT INTO players(id,name,role,overseas,base,points) VALUES(?,?,?,?,?,?)',(int(r['ID']),r['Player'],{'BAT':'Batter','BOWL':'Bowler','AR':'All-rounder','WK':'Wicketkeeper'}[r['Role']],int(r['Eligibility']=='Overseas'),round(float(r['Mock base price (Cr)'])*100),int(r['Illustrative rating'])))
    elif a=='set_date':
     value=d.get('date','')
     if not isinstance(value,str) or (value and date.fromisoformat(value).isoformat()!=value): raise ValueError('Invalid auction date')
